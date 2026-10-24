@@ -1,5 +1,5 @@
 require('nvim-treesitter.configs').setup({
-  ensure_installed = { 'vim', 'vimdoc', 'lua', 'cpp' },
+  ensure_installed = { 'vim', 'vimdoc', 'lua', 'cpp', 'rust' },
 
   auto_install = false,
 

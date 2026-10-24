@@ -54,3 +54,6 @@ vim.lsp.config('lua_ls', {
 -- mason-lspconfig v2 auto-enables every server installed via mason
 require('mason').setup()
 require('mason-lspconfig').setup()
+
+-- rust-analyzer comes from rustup, not mason, so enable it explicitly
+vim.lsp.enable('rust_analyzer')
