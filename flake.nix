@@ -44,6 +44,8 @@
 
           # Languages
           go
+          # Debian's nodejs is 20; Astro and other current tools need 22+
+          nodejs_24
 
           # Linters run by githooks/pre-commit
           shellcheck
