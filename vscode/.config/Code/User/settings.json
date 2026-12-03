@@ -50,7 +50,8 @@
     "workbench.colorCustomizations": {
         "statusBar.background": "#1A1A1A",
         "statusBar.noFolderBackground": "#212121",
-        "statusBar.debuggingBackground": "#263238"
+        "statusBar.debuggingBackground": "#263238",
+        "diffEditor.diagonalFill": "#00000000"
     },
     "gitlens.autolinks": [
         {
