@@ -40,6 +40,20 @@
     "diffEditor.renderMarginRevertIcon": false,
     "diffEditor.renderGutterMenu": false,
 
+    // Less chrome
+    "workbench.activityBar.location": "top",
+    "window.menuBarVisibility": "compact",
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "editor.renderLineHighlight": "gutter",
+    "editor.overviewRulerBorder": false,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.scrollbar.verticalScrollbarSize": 8,
+    "editor.scrollbar.horizontalScrollbarSize": 8,
+    "gitlens.codeLens.enabled": false,
+    "gitlens.currentLine.enabled": false,
+
     "github.copilot.enable": {
         "*": false,
         "plaintext": false,
