@@ -15,9 +15,9 @@
 [delta]
     navigate = true
     dark = true
-    side-by-side = true
     line-numbers = true
-    features = clean
+    # lazygit passes --features=clean, which replaces this list and drops side-by-side
+    features = clean side-by-side
 [delta "interactive"]
     keep-plus-minus-markers = true
 [delta "clean"]
