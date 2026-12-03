@@ -17,17 +17,14 @@
     dark = true
     side-by-side = true
     line-numbers = true
-    features = decorations
+    features = clean
 [delta "interactive"]
     keep-plus-minus-markers = true
-[delta "decorations"]
-    commit-decoration-style = blue ol
-    commit-style = raw
-    file-style = omit
-    hunk-header-decoration-style = blue box
-    hunk-header-file-style = red
+[delta "clean"]
+    file-style = bold yellow
+    file-decoration-style = none
     hunk-header-line-number-style = "#067a00"
-    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = none
 [merge]
     conflictstyle = diff3
 [diff]
