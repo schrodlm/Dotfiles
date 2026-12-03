@@ -36,6 +36,9 @@
     "diffEditor.experimental.showMoves": true,
     "diffEditor.hideUnchangedRegions.enabled": true,
     "diffEditor.wordWrap": "on",
+    "diffEditor.renderIndicators": false,
+    "diffEditor.renderMarginRevertIcon": false,
+    "diffEditor.renderGutterMenu": false,
 
     "github.copilot.enable": {
         "*": false,
