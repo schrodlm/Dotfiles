@@ -59,6 +59,29 @@
     "gitlens.codeLens.enabled": false,
     "gitlens.currentLine.enabled": false,
 
+    // Quiet startup
+    "update.showReleaseNotes": false,
+    "extensions.ignoreRecommendations": true,
+    "chat.growthNotification.enabled": false,
+    "gitlens.showWhatsNewAfterUpgrades": false,
+    "gitcharm.notifyOnIncomingCommits": false,
+    "gitcharm.notifyOnUnpushedCommits": false,
+    "gitcharm.notifyOnOrphanBranches": false,
+    "cmake.ignoreCMakeListsMissing": true,
+    "cmake.showConfigureWithDebuggerNotification": false,
+    "makefile.configureOnOpen": false,
+    "python.testing.promptToConfigure": false,
+    "python.analysis.enableTypeCheckingRecommendation": false,
+    "redhat.telemetry.enabled": false,
+    // C# and F# extensions activate on .sln and .csproj files in vendored code
+    "csharp.suppressDotnetRestoreNotification": true,
+    "csharp.suppressBuildAssetsNotification": true,
+    "dotnet.server.suppressLspErrorToasts": true,
+    "dotnet.server.suppressMiscellaneousFilesToasts": true,
+    "FSharp.disableFailedProjectNotifications": true,
+    "FSharp.suggestGitignore": false,
+    "FSharp.suggestSdkScripts": false,
+
     "github.copilot.enable": {
         "*": false,
         "plaintext": false,
