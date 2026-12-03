@@ -31,6 +31,12 @@
     "geminicodeassist.inlineSuggestions.enableAuto": false,
     "window.commandCenter": false,
     "workbench.layoutControl.enabled": false,
+
+    // Diff editor
+    "diffEditor.experimental.showMoves": true,
+    "diffEditor.hideUnchangedRegions.enabled": true,
+    "diffEditor.wordWrap": "on",
+
     "github.copilot.enable": {
         "*": false,
         "plaintext": false,
