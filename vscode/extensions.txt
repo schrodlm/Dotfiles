@@ -5,6 +5,8 @@ azemoh.one-monokai@0.5.2
 bbenoist.doxygen@1.0.0
 bbenoist.nix@1.0.1
 bfrangi.vscode-nightingale-theme@1.0.1
+catppuccin.catppuccin-vsc@3.19.0
+catppuccin.catppuccin-vsc-icons@1.26.0
 chaitanyashahare.lazygit@1.0.7
 cschlosser.doxdocgen@1.4.0
 donjayamanne.githistory@0.6.20

@@ -13,21 +13,18 @@
 [interactive]
     diffFilter = delta --color-only --features=interactive
 [delta]
-    navigate = true    
-    light = false      
-    side-by-side = true  
-    line-numbers = true   
-    features = decorations	 
+    navigate = true
+    dark = true
+    line-numbers = true
+    # lazygit passes --features=clean, which replaces this list and drops side-by-side
+    features = clean side-by-side
 [delta "interactive"]
     keep-plus-minus-markers = true
-[delta "decorations"]
-    commit-decoration-style = blue ol
-    commit-style = raw
-    file-style = omit
-    hunk-header-decoration-style = blue box
-    hunk-header-file-style = red
+[delta "clean"]
+    file-style = bold yellow
+    file-decoration-style = none
     hunk-header-line-number-style = "#067a00"
-    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = none
 [merge]
     conflictstyle = diff3
 [diff]
