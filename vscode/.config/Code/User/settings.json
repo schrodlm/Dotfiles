@@ -19,7 +19,6 @@
         "switch:command"
     ],
     "gitlens.graph.layout": "editor",
-    "terminal.integrated.fontFamily": "monospace",
     "editor.minimap.enabled": false,
     "gitlens.views.commitDetails.files.layout": "list",
     "githubPullRequests.pullBranch": "never",
@@ -61,7 +60,6 @@
         "editor.defaultFormatter": "xaver.clang-format"
     },
     "terminal.integrated.allowChords": false,
-    "terminal.integrated.cursorBlinking": true,
     "github.copilot.nextEditSuggestions.enabled": true,
     "claudeCode.preferredLocation": "panel",
     "C_Cpp.default.cppStandard": "c++23",
