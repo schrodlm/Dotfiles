@@ -1,5 +1,8 @@
 {
-    "workbench.colorTheme": "Gruvbox Dark (Hard)",
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "catppuccin.workbenchMode": "flat",
+    "catppuccin.accentColor": "blue",
     "C_Cpp.default.compilerPath": "/usr/bin/g++",
     "editor.fontSize": 16,
     "cmake.pinnedCommands": [
@@ -39,9 +42,11 @@
         "cpp": false
     },
     "workbench.colorCustomizations": {
-        "statusBar.background": "#1A1A1A",
-        "statusBar.noFolderBackground": "#212121",
-        "statusBar.debuggingBackground": "#263238"
+        "[Gruvbox Dark (Hard)]": {
+            "statusBar.background": "#1A1A1A",
+            "statusBar.noFolderBackground": "#212121",
+            "statusBar.debuggingBackground": "#263238"
+        }
     },
     "gitlens.autolinks": [
         {
