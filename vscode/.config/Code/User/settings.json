@@ -23,6 +23,8 @@
     ],
     "gitlens.graph.layout": "editor",
     "editor.minimap.enabled": false,
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
     "gitlens.views.commitDetails.files.layout": "list",
     "githubPullRequests.pullBranch": "never",
     "window.titleBarStyle": "custom",
