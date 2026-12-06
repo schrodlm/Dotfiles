@@ -13,11 +13,11 @@
 [interactive]
     diffFilter = delta --color-only --features=interactive
 [delta]
-    navigate = true    
-    light = false      
-    side-by-side = true  
-    line-numbers = true   
-    features = decorations	 
+    navigate = true
+    light = false
+    side-by-side = true
+    line-numbers = true
+    features = decorations
 [delta "interactive"]
     keep-plus-minus-markers = true
 [delta "decorations"]
