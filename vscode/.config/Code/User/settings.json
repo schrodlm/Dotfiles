@@ -67,8 +67,8 @@
     "C_Cpp.default.cppStandard": "c++23",
     "clang-format.language.cpp.fallbackStyle": "Visual Studio",
     "files.watcherExclude": {
-        "**/.bloop": true,
-        "**/.metals": true
+        "**/.bloop/**": true,
+        "**/.metals/**/*.{java,scala}": true
     },
     "latex-workshop.intellisense.biblatexJSON.replace": {
         
