@@ -125,6 +125,7 @@
 "terminal.integrated.gpuAcceleration": "on",
 "[rust]": {
     "editor.defaultFormatter": "jinxdash.prettier-rust"
-}
+},
+"gitcharm.changesViewMode": "vscode"
   
 }
