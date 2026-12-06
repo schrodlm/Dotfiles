@@ -14,7 +14,7 @@
     diffFilter = delta --color-only --features=interactive
 [delta]
     navigate = true
-    light = false
+    dark = true
     side-by-side = true
     line-numbers = true
     features = decorations
