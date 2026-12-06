@@ -149,6 +149,7 @@
 "[rust]": {
     "editor.defaultFormatter": "jinxdash.prettier-rust"
 },
+"markdown.preview.fontSize": 18,
 "gitcharm.changesViewMode": "vscode"
   
 }
